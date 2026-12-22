@@ -18,7 +18,7 @@
   "devDependencies": {
     "@atcute/bluesky": "^4.0.20",
     "@types/node": "^24.13.3",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@atproto/api": "^0.20.42",
@@ -41,9 +41,9 @@
   },
   "optionalDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.16.0",
-    "globals": "^17.15.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "jiti": "^2.7.0",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.77.0"
   }
 }
