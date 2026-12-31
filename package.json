@@ -37,13 +37,16 @@
       "undici": "^7.30.1"
     },
     "typescript-eslint": {},
-    "eslint": {}
+    "eslint": {},
+    "miniflare": {
+      "ws": "^8.23.4"
+    }
   },
   "optionalDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "jiti": "^2.7.0",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
